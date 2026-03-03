@@ -1,0 +1,13 @@
+services:
+  blaze:
+    image: samply/blaze:latest
+    container_name: blaze-fhir
+    environment:
+      ENABLE_TERMINOLOGY_SERVICE: "true"
+    ports:
+      - "8081:8080"
+    volumes:
+      - blaze-data:/app/data
+
+volumes:
+  blaze-data:

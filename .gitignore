@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Local terminology source files (downloaded by each user)
+SDTM Terminology.txt
+SDTM Terminology.csv
+SDTMTerminologyExample.csv
+
+# Generated artifacts
+output/
